@@ -1,13 +1,67 @@
 # MemorySmith — Landing page
 
-Site estático de apresentação do MemorySmith, um produto de cadernos em Markdown que ensinam a IA (Claude, ChatGPT, Grok) a escrever do jeito da pessoa, no lugar certo. Feito com HTML, CSS e JavaScript puros, sem framework.
+> **Sua IA, finalmente organizada.** Ensine uma vez como você trabalha. Ela escreve do seu jeito, no lugar certo, para sempre.
+
+[![Última release](https://img.shields.io/github/v/release/PedroBaliz/MemorySmith-Site?label=release&color=ff8a2b)](https://github.com/PedroBaliz/MemorySmith-Site/releases)
+[![Site no ar](https://img.shields.io/website?url=https%3A%2F%2Fmemorysmith.vercel.app&label=site&logo=vercel&up_message=no%20ar&down_message=fora%20do%20ar)](https://memorysmith.vercel.app/)
+![HTML](https://img.shields.io/badge/HTML-semântico-e34f26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-puro-1572b6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-sem%20framework-f7df1e?logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-r128-000000?logo=threedotjs&logoColor=white)
+![WCAG 2.2 AA](https://img.shields.io/badge/WCAG-2.2%20AA-0f56d7)
+
+**🌐 [Abrir o site](https://memorysmith.vercel.app/)** · [Login](https://memorysmith.vercel.app/login.html) · [Releases](https://github.com/PedroBaliz/MemorySmith-Site/releases) · [Wireframe no Figma](https://www.figma.com/design/4y6bZrUmPJUHARww8hJbQ0)
+
+![Abertura do site no desktop: o título "Sua IA, finalmente organizada." à esquerda, o logo do MemorySmith em partículas 3D à direita e, abaixo, a tela do produto com o caderno Projeto Atlas](docs/screenshots/home-desktop.png)
+
+## O que é o MemorySmith
+
+O MemorySmith é um serviço de **cadernos em Markdown que a sua IA lê e escreve**. Ele funciona dentro do Claude, do ChatGPT, do Grok e de qualquer cliente MCP. O problema que ele resolve: toda conversa com uma IA começa do zero. Você repete como gosta das coisas, ela salva no lugar errado e cada nota sai num formato diferente.
+
+No MemorySmith, o próprio caderno ensina a IA a trabalhar:
+
+| Ideia | O que faz |
+|---|---|
+| **Orientação** | As regras do caderno ficam escritas num só lugar. Toda conversa, em qualquer IA, começa por elas, e você não precisa repetir o pedido. |
+| **Pastas que dizem o que guardam** | Cada pasta (Entrevistas, Decisões, Reuniões...) explica o que vai nela. Você fala do seu jeito e a IA sabe onde cada coisa vai. |
+| **Modelos de nota** | Cada pasta tem um modelo. A IA segue o modelo, e cem notas parecem escritas pela mesma pessoa. |
+| **Trilha de autoria** | Toda mudança registra a pessoa, a IA e o horário. Você vê o que a IA fez. |
+| **Tudo num caderno** | Texto, planilhas, painéis de BI, Kanban e arquivos, cada coisa ligada às outras. |
+| **Markdown de verdade** | Nada fica preso: você exporta quando quiser e leva tudo com você. |
+| **Um endereço** | Nada para instalar. Você cola `https://mcp.memorysmith.app/mcp` no conector da sua IA, entra com a sua conta e pronto. |
+
+## O que é este repositório
+
+Este repositório é a **landing page** do produto: o site que apresenta o MemorySmith, explica como ele funciona e leva a pessoa a assinar. São duas páginas, a inicial (`index.html`) e a de login (`login.html`), feitas com **HTML, CSS e JavaScript puros, sem framework e sem build**.
+
+A página inicial mostra o produto funcionando, em vez de só falar dele:
+
+- **Abertura com demonstração:** uma janela do app mostra três momentos de um dia com o caderno "Projeto Atlas", trocando de cena sozinha ou pelas setas.
+- **Fundo 3D:** o logo do MemorySmith é desenhado em partículas com Three.js. Ele se desfaz enquanto você rola a página e se junta de novo no fim.
+- **Capacidades em abas:** editor, planilha, BI, projetos, drive e busca, cada uma com uma tela de exemplo.
+- **Modelos da comunidade** num carrossel, **guia de conexão** com abas por IA e botão Copiar, **perguntas frequentes** com busca e **formulário de contato** validado.
+- **Painel de acessibilidade** (botão azul no canto): tema claro ou escuro, quatro tamanhos de texto, fundo animado ligado ou desligado, menos animações e links sublinhados. As escolhas ficam salvas e valem nas duas páginas.
+- **Acessível (WCAG 2.2 AA)** e **responsivo**, do celular ao desktop.
+
+## Sumário
+
+- [Site no ar](#site-no-ar)
+- [Como abrir no computador](#como-abrir-no-computador)
+- [Estrutura](#estrutura)
+- [Seções e recursos](#seções-e-recursos)
+- [Como o site foi construído, passo a passo](#como-o-site-foi-construído-passo-a-passo)
+- [Acessibilidade (WCAG 2.2)](#acessibilidade-wcag-22)
+- [Paleta de cores](#paleta-de-cores)
+- [Dependências externas](#dependências-externas)
+- [Wireframe](#wireframe)
 
 ## Site no ar
 
 - **Página inicial:** https://memorysmith.vercel.app/
 - **Login:** https://memorysmith.vercel.app/login.html
+- **Versão atual:** veja a [última release](https://github.com/PedroBaliz/MemorySmith-Site/releases/latest)
 
-O site é publicado na [Vercel](https://vercel.com/) a partir deste repositório. Por ser um site estático, não precisa de build: a Vercel serve os arquivos como estão.
+O site é publicado na [Vercel](https://vercel.com/) a partir deste repositório. Cada merge no `main` vai para o ar sozinho. Como o site é estático, não precisa de build: a Vercel serve os arquivos como estão.
 
 ## Como abrir no computador
 
